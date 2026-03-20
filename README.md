@@ -23,6 +23,13 @@ Full Support (Read & Tag Write): .mp3, .flac, .m4a, .wma, .ogg, .ape
 
 Partial Support (Read & Move Only): .wav
 
+![SonicCatalog01](https://github.com/user-attachments/assets/d1477380-4d0c-4b1d-9f15-61cfb16c30b2)
+
+![SonicCatalog02](https://github.com/user-attachments/assets/bdcff516-8e8d-4a1b-8d2a-819e840d806d)
+
+![SonicCatalog03](https://github.com/user-attachments/assets/8ebb3449-fb0f-4ab6-8aa0-aeb6564b9b87)
+
+
 🚀 Quick Start Guide
 Step 1: Initial API Setup (First-Time Use)
 Navigate to the [Settings] tab.
