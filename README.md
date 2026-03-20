@@ -1,5 +1,7 @@
 SonicCatalog - User Manual
+
 Author: Leon Sun
+
 Email: luna_angel@hotmail.com
 
 🎵 About SonicCatalog
